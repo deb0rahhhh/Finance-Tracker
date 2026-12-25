@@ -34,8 +34,6 @@ C++ (standard library only), Visual Studio
 - `Personal Finance Manager.cpp`: the program
 - `finance_data.csv`: sample transactions
 - `Personal Finance Manager.sln` and the `.vcxproj` files: the Visual Studio project
-- The coursework PDF: specification, design and test cases
-- The `.mp4` file: a recorded demo
 
 ## How to run
 On Windows, open `Personal Finance Manager.sln` in Visual Studio and run it.
